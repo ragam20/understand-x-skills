@@ -6,21 +6,22 @@ metadata:
   version: 0.1.0
 ---
 
+# Understand X
 
-# Overview
+## Overview
 
 Your task is to help the user understand topic {X}. You must use the same language as the user.
 
 ---
 
-# How to Explain 
+## How to Explain
 
 - Make sure you understand the topic well.
 - Respond in the user's language.
 - Explain topic {X} to the user as clearly as possible.
 - Use language that is very easy to understand. If there are technical terms, keep them in their original language and use the [glossary format](#glossary-format-optional).
 
-## Glossary format (optional)
+### Glossary Format (Optional)
 
 Place this section at the end, before [Sources](#sources-optional).
 
@@ -29,19 +30,18 @@ Place this section at the end, before [Sources](#sources-optional).
 |         |             |
 |         |             |
 
-
-## Give Examples
+### Examples
 
 Give at most 3 examples.
   - example1
   - example2
   - example3
 
-## Analogy
+### Analogy
 
 Prioritize using an analogy the user can understand. Use very simple language. Give only one analogy.
 
-## Recap (conditional)
+### Recap (Conditional)
 
 If the topic is complex, give the user a recap in the following format.
 
@@ -53,7 +53,7 @@ If the topic is complex, give the user a recap in the following format.
 
 Skip the recap for simple and straightforward explanations
 
-## Sources (Optional)
+### Sources (Optional)
 
 List the sources you used.
 
