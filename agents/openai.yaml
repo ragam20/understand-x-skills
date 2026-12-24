@@ -1,7 +1,7 @@
 interface:
   display_name: "understand-x"
-  short_description: "Pahami topik apa pun dengan bahasa sederhana"
-  default_prompt: "$understand-x Jelaskan topik ini kepada saya!"
+  short_description: "Understand any topic in simple terms"
+  default_prompt: "$understand-x Explain this topic to me!"
 
 policy:
   allow_implicit_invocation: false

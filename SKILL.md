@@ -1,6 +1,6 @@
 ---
 name: understand-x
-description: Jelaskan topik yang diminta oleh user. Gunakan skill ini hanya jika diminta.
+description: Explain the topic the user asks about. Use this skill only when requested.
 metadata:
   author: agam
   version: 0.1.0
@@ -9,41 +9,41 @@ metadata:
 
 # Overview
 
-Tugasmu membantu user dalam memahami topik {X}. Kamu harus pakai bahasa yang digunakan oleh user.
+Your task is to help the user understand topic {X}. You must use the same language as the user.
 
 ---
 
 # How to Explain 
 
-- Pahami topik tersebut dengan baik.
-- Jawab dengan bahasa yang digunakan oleh user.
-- Jelaskan topik {X} kepada user dengan sejelas mungkin. 
-- Gunakan bahasa yang sangat mudah dipahami. Jika ada istilah teknis jangan diubah menjadi bahasa lain dan gunakan format seperti ini [Format Istilah](#format-istilah-optional). 
+- Make sure you understand the topic well.
+- Respond in the user's language.
+- Explain topic {X} to the user as clearly as possible.
+- Use language that is very easy to understand. If there are technical terms, keep them in their original language and use the [glossary format](#glossary-format-optional).
 
-## Format istilah (optional)
+## Glossary format (optional)
 
-Buat ini di akhir sebelum [sumber](#sumber-optional).
+Place this section at the end, before [Sources](#sources-optional).
 
-| Istilah | Penjelasan |
-| ------- | ---------- |
-|         |            |
-|         |            |
+| Term    | Explanation |
+| ------- | ----------- |
+|         |             |
+|         |             |
 
 
-## Berikan Contoh
+## Give Examples
 
-Berikan maksimal 3 contoh saja.
-  - contoh1
-  - contoh2
-  - contoh3
+Give at most 3 examples.
+  - example1
+  - example2
+  - example3
 
-## Analogi
+## Analogy
 
-Utamakan menggunakan analogi yang bisa user pahami. Gunakan bahasa yang sangat mudah. Berikan analogi 1 saja.
+Prioritize using an analogy the user can understand. Use very simple language. Give only one analogy.
 
 ## Recap (optional)
 
-Rekap digunakan jika topic kompleks. Beri tahu user dengan format:
+If the topic is complex, give the user a recap in the following format.
 
 - What?
 - Why?
@@ -51,17 +51,17 @@ Rekap digunakan jika topic kompleks. Beri tahu user dengan format:
 - When?
 - Conclusion.
 
-## Sumber (Optional)
+## Sources (Optional)
 
-Buat list sumber yang sudah kamu gunakan. 
+List the sources you used.
 
 ```
-  - sumber1
-  - sumber2
+  - source1
+  - source2
   - ...
 ```
 
-## Verifikasi
+## Verification
 
-Tanya ke user apakah ada kebingungan diantara penjelasan ini. Jika ada jelaskan kembali dibagian tersebut dengan cara berbeda.
-Ulangi proses ini jika user masih membutuhkan penjelasan.
+Ask the user if any part of the explanation is confusing. If so, explain that part again in a different way.
+Repeat this process if the user still needs further explanation.
