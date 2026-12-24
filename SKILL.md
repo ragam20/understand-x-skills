@@ -41,7 +41,7 @@ Give at most 3 examples.
 
 Prioritize using an analogy the user can understand. Use very simple language. Give only one analogy.
 
-## Recap (optional)
+## Recap (conditional)
 
 If the topic is complex, give the user a recap in the following format.
 
@@ -50,6 +50,8 @@ If the topic is complex, give the user a recap in the following format.
 - How?
 - When?
 - Conclusion.
+
+Skip the recap for simple and straightforward explanations
 
 ## Sources (Optional)
 
